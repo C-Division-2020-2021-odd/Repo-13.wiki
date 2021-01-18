@@ -11,7 +11,9 @@ The main principal of this project is to utilize least amount of energy to perfo
 The name, Geneva drive, is derived from the devices earliest application in mechanical Watches, which were popularized in Geneva, being the classical origin of watchmaking industry 
 The Geneva drive is also called a "Maltese cross mechanism" due to the visual resemblance when the rotating wheel has four spokes, since they can be made
  small, and are able to mechanical stress. these mechanisms are frequently used in mechanical watches. 
-in the most common arrangement of the Geneva drive, the client wheel has four slots and thus advances the drive by one step at a time (each step being 90 degrees) for each full if the steered wheel has n slots, it advances by 360 inn per full rotation of the propeller wheel.        
+in the most common arrangement of the Geneva drive, the client wheel has four slots and thus advances the drive by one step at a time (each step being 90 degrees) for each full if the steered wheel has n slots, it advances by 360 inn per full rotation of the propeller wheel.
+![Geneva mechanism](https://upload.wikimedia.org/wikipedia/commons/9/9b/Geneva_mechanism_6spoke_animation.gif)
+       
 
  
     
