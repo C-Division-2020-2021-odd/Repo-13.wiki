@@ -13,7 +13,7 @@ the cam drive disc has a pin attached to it, which enters into the slot of Genev
 |---|elecrical or mechanical|----|
 |1|frames/table- Mechanical|Geneva mechanism|http://learnmech.com/mechanical engineering| 
 |2|rollers-mechanical|geneva mechanism|learnmech|
-|3|punching die set, punch tool, die& punch, sheet metal raw material, pin| the main principal of the project is to utilize least amount of energy to perform multiple operations simultaneously. it is a demonstration of how a single power source with combination of different mechanical techniques can efficiently perform simple operations in an industry.|Mechanical 20hz|
+|3|punching die set, punch tool, die& punch, sheet metal raw material, pin-Mechanical| the main principal of the project is to utilize least amount of energy to perform multiple operations simultaneously. it is a demonstration of how a single power source with combination of different mechanical techniques can efficiently perform simple operations in an industry.|Mechanical 20hz|
 
 
 
