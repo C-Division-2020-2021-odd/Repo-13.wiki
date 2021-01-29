@@ -1,8 +1,8 @@
 # 1. Problem Definition 
 
 ## 1. Designers:Smita
-2.Clients:
-3.Users:
+## 2.Clients:Prem
+## 3.Users:Bangarappa, kavya
 
 # Need statements:Automated Stamping Machine 
 ## 1.1 Question And answers
