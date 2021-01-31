@@ -6,13 +6,14 @@
 
 # Need statements:Automated Stamping Machine 
 ## 1.1 Question And answers
-|sl.no|Questions such as|Answers|Objectives/functions/constraint|
-|------|------|-------|------|
+|sl.no|Questions such as|Answers|Objectives|functions|constraint|
+|------|------|-------|------|-----|-------|
 |1|what should be size of machine|4 to 5 cubic feet|o|
 |2|Machine should be portable or not|It should be portable|o|
-|3|max.weight of Machine|4to 5 kg|c|
-|4|max price|3000 to 4000|c|
-|5|does machine should be adjustable with dates|yes 10 stamps per min|
+|3|max.weight of Machine|4to 5 kg|----|-------|c|
+|4|max price|3000 to 4000|--------|----|c|
+|5|does machine should be adjustable with dates|yes 10 stamps per min|------|------|c|
+|6|should the machine be automatic or or manual|automatic|o|
 
 ## 1.2 Obtain the information through basic Survey and customer interaction and arrive at Requirements
 |sl.no|Observation and from lit.survey|Requirements|
