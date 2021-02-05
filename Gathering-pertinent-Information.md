@@ -4,7 +4,7 @@ Automatic stamping machine way for the better tomorrow &need for the innovation.
 ## INTRODUCTION 
 Automatic stamping machine is the one of the possible ways to reduce the human effort. in day today life, stamping is usually used like in post officers, schools, colleges etc.. for a usual stamping to be done, it takes lot of time &human efforts to complete the job.
 Moreover if the work that has to be done is more, then it takes much time and patience to finish the job 
-The main motive of the this project is to create better employment for the disabled. Automatic stamping is reliable and reproducible. this is not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment. Automation greatly improves the profit and productivity, it is very scalable.
+The main motive of the this project is to create better employment for the disabled. Automatic stamping is reliable and reproducible. this is not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment. Automation greatly improves the profit and productivity, it is very scalable.![automated stamping machine](https://upload.wikimedia.org/wikipedia/commons/0/01/Power_press_animation.gif)
 # Advantages;
 ### it minimizes the human effort which is required for stamping. 
 ### it is easy to operate 
