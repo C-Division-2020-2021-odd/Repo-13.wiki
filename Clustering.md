@@ -1,1 +1,1 @@
-![](https://github.com/C-Division-2020-2021-odd/Repo-13/blob/main/clustering_page-0001.jpg)
+![punching machine](https://github.com/C-Division-2020-2021-odd/Repo-13/commit/c5a5d03719fdf391dd021798e487f444e69b4dd0)
